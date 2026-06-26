@@ -1,0 +1,382 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Poppins,sans-serif;
+
+    background:
+    linear-gradient(rgba(0,0,0,.88),rgba(0,0,0,.95)),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=80");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    color:white;
+
+    min-height:100vh;
+}
+
+.overlay{
+
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.45);
+    z-index:-1;
+
+}
+
+.container{
+
+    width:90%;
+    max-width:1400px;
+
+    margin:auto;
+
+    padding:40px 0 80px;
+
+}
+
+h1{
+
+    text-align:center;
+
+    font-family:Cinzel,serif;
+
+    font-size:58px;
+
+    color:#FFD700;
+
+    letter-spacing:3px;
+
+    text-shadow:
+    0 0 12px rgba(255,215,0,.5);
+
+}
+
+.subtitle{
+
+    text-align:center;
+
+    margin-top:15px;
+
+    color:#d8d8d8;
+
+    font-size:18px;
+
+    margin-bottom:45px;
+
+}
+
+.search-box{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-bottom:50px;
+
+}
+
+.search-box input{
+
+    width:600px;
+
+    padding:18px 25px;
+
+    background:#111;
+
+    border:2px solid #caa64d;
+
+    border-radius:50px;
+
+    color:white;
+
+    font-size:18px;
+
+    outline:none;
+
+}
+
+.search-box input::placeholder{
+
+    color:#888;
+
+}
+
+.search-box input:focus{
+
+    box-shadow:0 0 20px rgba(255,215,0,.35);
+
+}
+
+.search-box button{
+
+    padding:18px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#d4af37;
+
+    color:black;
+
+    font-size:17px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.search-box button:hover{
+
+    background:#FFD700;
+
+    transform:scale(1.05);
+
+}
+
+h2{
+
+    color:#FFD700;
+
+    margin:35px 0 25px;
+
+    font-size:30px;
+
+}
+
+.movies-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+
+    gap:30px;
+
+}
+
+.movie-card{
+
+    background:#111;
+
+    border:2px solid #caa64d;
+
+    border-radius:16px;
+
+    overflow:hidden;
+
+    transition:.35s;
+
+    box-shadow:
+
+    0 8px 20px rgba(0,0,0,.6);
+
+}
+
+.movie-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+
+    0 15px 35px rgba(255,215,0,.25);
+
+}
+
+.movie-card img{
+
+    width:100%;
+
+    height:420px;
+
+    object-fit:cover;
+
+}
+
+.movie-info{
+
+    padding:18px;
+
+}
+
+.movie-info h3{
+
+    font-size:22px;
+
+    color:white;
+
+    margin-bottom:8px;
+
+}
+
+.movie-info p{
+
+    color:#caa64d;
+
+    margin-bottom:18px;
+
+}
+
+.fav-btn{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#d4af37;
+
+    color:black;
+
+    font-weight:bold;
+
+    font-size:15px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.fav-btn:hover{
+
+    background:#FFD700;
+
+}
+
+.fav-btn.added{
+
+    background:#9c7b18;
+
+    color:white;
+
+}
+
+.favorites-section{
+
+    margin-top:70px;
+
+    border-top:2px solid #6b5520;
+
+    padding-top:35px;
+
+}
+
+.no-result{
+
+    text-align:center;
+
+    font-size:22px;
+
+    color:#aaa;
+
+    grid-column:1/-1;
+
+    padding:60px;
+
+}
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#caa64d;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#FFD700;
+
+}
+
+@media(max-width:768px){
+
+.search-box{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.search-box input{
+
+    width:100%;
+
+}
+
+.search-box button{
+
+    width:100%;
+
+}
+
+h1{
+
+    font-size:40px;
+
+}
+
+.movie-card img{
+
+    height:360px;
+
+}
+
+}
+
+.delete-btn{
+
+    width:100%;
+    padding:10px;
+
+    margin-top:10px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#b91c1c;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.delete-btn:hover{
+
+    background:#dc2626;
+
+}

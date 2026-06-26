@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎬 Film Axtarışı</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+    <h1>🎬 FILM AXTARIŞI</h1>
+
+    <p class="subtitle">
+        Sevdiyin filmləri axtar, kəşf et və sevimlilərinə əlavə et.
+    </p>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Film adı yaz...">
+
+        <button id="searchBtn">
+            🔍 Axtar
+        </button>
+
+    </div>
+
+    <h2>🍿 Axtarış Nəticələri</h2>
+
+    <div id="results" class="movies-grid"></div>
+
+    <div class="favorites-section">
+
+        <h2>❤️ Sevimlilər</h2>
+
+        <div id="favorites" class="movies-grid"></div>
+
+    </div>
+
+</div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
